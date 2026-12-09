@@ -27,7 +27,7 @@ export const { ObserveModule, ObserveInstrument } = createObserveModule();
       inject: [ConfigService],
 
       useFactory: (config: ConfigService) => ({
-        type: 'postgres',
+        type: 'mysql',
 
         host: config.get<string>('DB_HOST'),
         port: config.get<number>('DB_PORT'),

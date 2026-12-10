@@ -1,16 +1,15 @@
 import { Module } from '@nestjs/common';
 import { TypeOrmModule } from '@nestjs/typeorm';
-
-import { ShortUrlOrmEntity } 
-from './infrastructure/persistence/entities/shortUrlEntity';
+import { UrlManagementController } from './controllers/url-management/url-management.controller';
+import { UrlManagementService } from './services/url-management/url-management.service';
 
 @Module({
   imports: [
     TypeOrmModule.forFeature([
-      ShortUrlOrmEntity,
     ]),
   ],
-  providers: [],
+  providers: [UrlManagementService],
   exports: [],
+  controllers: [UrlManagementController],
 })
 export class UrlManagementModule {}

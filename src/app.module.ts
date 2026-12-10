@@ -4,7 +4,7 @@ import { ConfigModule, ConfigService } from '@nestjs/config';
 import { TypeOrmModule } from '@nestjs/typeorm';
 import { AppController } from './app.controller';
 import { AppService } from './app.service';
-import { UrlManagementModule } from './modules/url-management/url-management.module';
+import { UrlManagementModule } from './modules/url-management/urlManagement.module';
 
 export const { ObserveModule, ObserveInstrument } = createObserveModule();
 

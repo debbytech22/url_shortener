@@ -1,5 +1,5 @@
 import { Test, TestingModule } from '@nestjs/testing';
-import { UrlManagementController } from './url-management.controller';
+import { UrlManagementController } from './urlManagement.controller';
 
 describe('UrlManagementController', () => {
   let controller: UrlManagementController;

@@ -1,7 +1,7 @@
 import { Test, TestingModule } from '@nestjs/testing';
 import { getRepositoryToken } from '@nestjs/typeorm';
 import { ShortUrlEntity } from '../../entities/shortUrl.entity';
-import { UrlManagementService } from './url-management.service';
+import { UrlManagementService } from './urlManagement.service';
 
 describe('UrlManagementService', () => {
   let service: UrlManagementService;

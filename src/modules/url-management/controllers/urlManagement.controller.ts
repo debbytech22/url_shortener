@@ -8,10 +8,10 @@ import {
 } from '@nestjs/common';
 
 import { CreateShortUrlDto } 
-from '../../dto/createShortUrl.dto';
+from '../dto/createShortUrl.dto';
 
 import { UrlManagementService } 
-from '../../services/urlManagement/urlManagement.service';
+from '../services/urlManagement.service';
 
 /**
  * Handles HTTP requests related to URL management.

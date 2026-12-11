@@ -4,10 +4,12 @@ import { TypeOrmModule } from '@nestjs/typeorm';
 
 import { ShortUrlEntity } from './entities/shortUrl.entity';
 import { UrlManagementService } 
-from './services/urlManagement/urlManagement.service';
+from './services/urlManagement.service';
 
 import { UrlManagementController } 
-from './controllers/urlManagement/urlManagement.controller';
+from './controllers/urlManagement.controller';
+
+import { ShortCodeGeneratorService } from './services/shortCodeGenerator.service';
 
 @Module({
   imports: [
